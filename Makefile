@@ -94,7 +94,7 @@ app-upload: ## Verify and upload the app, creating the release at its existing t
 		gh release upload "v$(APP_VERSION)" "$(APP_ARCHIVE)" --repo mickeyl/PNGuin; \
 	else \
 		gh release create "v$(APP_VERSION)" "$(APP_ARCHIVE)" --repo mickeyl/PNGuin \
-			--verify-tag --title "PNGuin $(APP_VERSION)" --notes-from-tag; \
+			--verify-tag --title "PNGuin $(APP_VERSION)" --notes-file "Packaging/releases/$(APP_VERSION).md"; \
 	fi
 	@printf '\nApp uploaded. Copy %s/pnguin.rb to homebrew-formulae/Casks/pnguin.rb and publish the tap.\n' "$(DIST_DIR)"
 

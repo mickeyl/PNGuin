@@ -171,6 +171,8 @@ creating that release at the existing remote tag if necessary. It refuses to cre
 overwrite an existing asset; authentication and network errors stop publication. Do not publish the
 cask before that upload succeeds.
 
+Release notes for a new release live in `Packaging/releases/<version>.md`.
+
 Review and commit `Casks/pnguin.rb` in the tap, then push it and run `brew update` before installing.
 An existing manually installed `/Applications/PNGuin.app` can be replaced with
 `brew install --cask --force mickeyl/formulae/pnguin`; this preserves preferences and saved screenshots.
