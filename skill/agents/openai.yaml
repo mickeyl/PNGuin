@@ -1,0 +1,4 @@
+interface:
+  display_name: "iPhone Screenshot"
+  short_description: "Capture device or simulator screenshots with PNGuin"
+  default_prompt: "Use $iphone-screenshot to capture and show the connected iPhone."

@@ -116,9 +116,7 @@ checking readiness.
 
 ### Using it from an AI agent
 
-Give your agent a skill or instruction like: *run `iphone-screenshot`, then read the printed PNG.* If it
-exits with 4, ask the user to unlock the phone; with 3, run `iphone-screenshot list` and ask which device
-is meant.
+The [iPhone Screenshot skill](skill/SKILL.md) covers target selection, capture and inspecting the resulting PNG. Link the repository’s `skill/` directory as `iphone-screenshot` in your agent’s skills directory.
 
 ## How it works
 
