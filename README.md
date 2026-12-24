@@ -36,6 +36,7 @@ PNGuin (say *penguin*) delivers PNGs from your devices. It is two things built o
 After the app archive and cask have been published (see the release workflow below):
 
 ```sh
+brew trust --cask mickeyl/formulae/pnguin
 brew install --cask mickeyl/formulae/pnguin
 ```
 
@@ -47,6 +48,7 @@ To uninstall: `brew uninstall --cask pnguin`. Settings and saved screenshots are
 
 ```sh
 brew tap mickeyl/formulae
+brew trust mickeyl/formulae
 brew install --formula pnguin
 ```
 
